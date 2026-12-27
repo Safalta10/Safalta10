@@ -16,6 +16,23 @@ I'm an Electronics, Communication and Information Engineering student from Nepal
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
+## 💻 Personal Projects
+
+A collection of small projects and experiments created while learning and exploring programming.
+
+### 🎮 Games
+
+| Project | Description | Language |
+|---|---|---|
+| [Falling Ball Catcher](https://github.com/Safalta10/Falling-Ball-Catcher) | A simple catching game | Python |
+| [Guess the Number](https://github.com/Safalta10/Guess-the-Number) | A number-guessing game | Python |
+
+### 🛠️ Other Projects
+
+| Project | Description | Language |
+|---|---|---|
+| [Event Planner Manager](https://github.com/Safalta10/oop_proj-c-) | An application for planning and organizing events | C++ |
+
 ## 📚 Labs & Coursework
 
 A personal collection of engineering programs, practicals, and experiments.
