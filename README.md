@@ -16,12 +16,15 @@ I'm an Electronics, Communication and Information Engineering student from Nepal
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-A personal collection of engineering programs, practicals and experiments 
+## Labs & Coursework
 
-| Folder | What's inside |
-| --- | --- |
-| [numerical-methods](numerical-methods) | Python and NumPy programs |
-| [computer-organization-architecture](computer-organization-architecture) | Python simulations |
-| [computer-graphics](computer-graphics) | Python and NumPy graphics algorithms |
-| [AI](AI) | Classwork & mini projects; lab practicals folder |
+A personal collection of engineering programs, practicals, and experiments.
 
+| Folder | What's Inside |
+|---|---|
+| [Numerical Methods](https://github.com/Safalta10/engineering-labs-and-coursework/tree/main/numerical-methods) | Python and NumPy programs |
+| [Computer Organization & Architecture](https://github.com/Safalta10/engineering-labs-and-coursework/tree/main/computer-organization-architecture) | Python simulations |
+| [Computer Graphics](https://github.com/Safalta10/engineering-labs-and-coursework/tree/main/computer-graphics) | Python and NumPy graphics algorithms |
+| [AI](https://github.com/Safalta10/engineering-labs-and-coursework/tree/main/AI) | Classwork and mini projects; lab practicals folder |
+
+🔗 [Explore the complete repository](https://github.com/Safalta10/engineering-labs-and-coursework)
